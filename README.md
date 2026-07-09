@@ -8,4 +8,16 @@
 
 所以我就开发了这款模组：Minecraft Crash
 
-它的作用十分简单，MC在加载该模组是就会崩溃，并且自动下载更有趣的原神
+它的作用十分简单，MC在加载该模组时就会崩溃，并且自动下载更有趣的原神
+
+# 构建
+
+使用如下命令：
+
+```bash
+git clone https://github.com/JiJiucha/Minecraft-Crash
+cd Minecraft-Crash
+./gradlew build
+```
+
+编译产物位于`build/lib/`下
