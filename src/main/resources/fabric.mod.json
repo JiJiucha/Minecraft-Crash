@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "minecraft-crash",
+	"version": "${version}",
+	"name": "Minecraft Crash",
+	"description": "Crash when Minecraft launch and download Genshin Impact.",
+	"authors": [
+		"JiJiucha"
+	],
+	"contact": {
+		"homepage": "https://jijiucha.github.io/",
+		"sources": "https://github.com/JiJiucha/Minecraft-Crash"
+	},
+	"license": "MIT",
+	"icon": "assets/minecraft-crash/icon.png",
+	"environment": "client",
+"entrypoints": {
+		"client": [
+			"io.github.jijiucha.client.CrashModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": "*",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
