@@ -1,9 +1,11 @@
-# Template Mod
+# Minecraft Crash
 
-## Setup
+在Minecraft中，我们通过模组加载器，可以玩到各式各样的模组
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+但是部分模组的内容十分复杂，容易把我们的大脑烧坏
 
-## License
+游玩时间久了还很容易感到无聊
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+所以我就开发了这款模组：Minecraft Crash
+
+它的作用十分简单，MC在加载该模组是就会崩溃，并且自动下载更有趣的原神
