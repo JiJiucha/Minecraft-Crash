@@ -8,7 +8,7 @@
 		"JiJiucha"
 	],
 	"contact": {
-		"homepage": "https://jijiucha.github.io/",
+		"homepage": "https://cc.jijiucha/",
 		"sources": "https://github.com/JiJiucha/Minecraft-Crash"
 	},
 	"license": "MIT",
@@ -16,7 +16,7 @@
 	"environment": "client",
 "entrypoints": {
 		"client": [
-			"io.github.jijiucha.client.CrashModClient"
+			"cc.jijiucha.client.CrashModClient"
 		]
 	},
 	"depends": {
